@@ -7,9 +7,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch: # main-checks.yml, for heads a GITHUB_TOKEN merge made
 
-# Least privilege by default. A job that needs more says so itself.  workflow_dispatch: # main-checks.yml, for heads a GITHUB_TOKEN merge made
-
+# Least privilege by default. A job that needs more says so itself.
 permissions:
   contents: read
 

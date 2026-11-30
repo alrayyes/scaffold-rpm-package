@@ -37,4 +37,14 @@ check "a head with no ci run gets ci and release" 0 "workflow run ci.yml --ref m
 workflow run release-please.yml --ref main --repo o/r"
 check "a head with a ci run is left alone" 1 ""
 
+# gh refuses to dispatch a workflow that doesn't declare the trigger.
+for wf in ci.yml release-please.yml; do
+	if sed -n '/^on:/,/^[a-z-]*:/{/^on:/!p;}' "$here/../.github/workflows/$wf" | grep -q '^  workflow_dispatch:'; then
+		echo "ok   $wf can be dispatched"
+	else
+		echo "FAIL $wf lacks workflow_dispatch under on:"
+		fail=1
+	fi
+done
+
 exit "$fail"
