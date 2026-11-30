@@ -130,6 +130,13 @@ request-repo` rejects it later.
 Start here: [Joining the Package
 Maintainers](https://docs.fedoraproject.org/en-US/package-maintainers/Joining_the_Package_Maintainers/).
 
+## Checks on Dependabot merges
+
+Dependabot's auto-merge lands pull requests with `GITHUB_TOKEN`, so those heads
+of `main` start no `push` runs. `main-checks.yml` runs hourly and, when `main`'s
+head has no `ci` run, dispatches `ci` and the release workflow on it through
+`scripts/dispatch-main-checks.sh`.
+
 ## Actions event policy
 
 The workflows here use `pull_request_target`. GitHub's default Actions policy
