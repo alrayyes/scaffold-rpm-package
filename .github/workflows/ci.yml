@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch: # main-checks.yml, for heads a GITHUB_TOKEN merge made
 
 # Least privilege by default. A job that needs more says so itself.
 permissions:
@@ -53,6 +54,8 @@ jobs:
         run: bun run format:check
       - name: markdownlint
         run: bun run lint:md
+      - name: main-checks dispatch test
+        run: ./scripts/test-dispatch-main-checks.sh
 
   # A hook is something you can skip, and the version number depends on
   # these messages being right, so the whole branch is checked here too.
