@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.6](https://github.com/alrayyes/scaffold-rpm-package/compare/v0.3.5...v0.3.6) (2026-11-30)
+
+
+### Bug Fixes
+
+* **ci:** check main after a Dependabot merge ([#55](https://github.com/alrayyes/scaffold-rpm-package/issues/55)) ([e2c3ff9](https://github.com/alrayyes/scaffold-rpm-package/commit/e2c3ff9151bc1a5cbd27df9956eee3aaabc7133f)), closes [#54](https://github.com/alrayyes/scaffold-rpm-package/issues/54)
+
 ## [0.3.5](https://github.com/alrayyes/scaffold-rpm-package/compare/v0.3.4...v0.3.5) (2026-10-28)
 
 
