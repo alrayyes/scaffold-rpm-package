@@ -16,9 +16,9 @@ This file is for whoever changes this template. The
   Prettier, markdownlint, and the [lefthook](https://lefthook.dev) that
   runs the git hooks. There's a `package.json`, but nothing here is
   JavaScript; it exists only so those tools resolve and stay pinned.
-- **[gitleaks](https://github.com/gitleaks/gitleaks)**, on your `PATH`, for
-  the secret scan the pre-commit and pre-push hooks run. CI runs the same
-  scan from a pinned image, so there's nothing to match in the version.
+- **Docker** is also what the secret scan needs: the pre-commit and pre-push
+  hooks and CI run [gitleaks](https://github.com/gitleaks/gitleaks) from the
+  image `.github/gitleaks/Dockerfile` pins.
 
 One command installs the linters and the git hooks:
 

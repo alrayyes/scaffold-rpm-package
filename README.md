@@ -25,8 +25,8 @@ this paragraph.
 - **[bun](https://bun.sh)**, for the tooling that isn't RPM packaging —
   commitlint, Prettier, markdownlint, and the
   [lefthook](https://lefthook.dev) that runs the git hooks.
-- **[gitleaks](https://github.com/gitleaks/gitleaks)**, for the secret scan
-  the git hooks run.
+- The git hooks also run their secret scan under Docker, so there's no
+  gitleaks to install.
 
 ## Adapting this template
 
