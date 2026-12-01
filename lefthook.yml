@@ -9,7 +9,7 @@
 pre-commit:
   jobs:
     - name: gitleaks
-      run: gitleaks git --staged --redact --no-banner
+      run: ./scripts/hook-tool.sh gitleaks git --staged --redact --no-banner
 
     # Prettier decides the layout, markdownlint then judges what Prettier
     # produced. The other order has markdownlint fixing something Prettier is
@@ -44,11 +44,14 @@ commit-msg:
 pre-push:
   parallel: true
   jobs:
+    - name: hook-tool-test
+      run: ./scripts/test-hook-tool.sh
+
     - name: main-checks-dispatch
       run: ./scripts/test-dispatch-main-checks.sh
 
     - name: gitleaks
-      run: gitleaks git --redact --no-banner
+      run: ./scripts/hook-tool.sh gitleaks git --redact --no-banner
 
     # These are `package.json` scripts rather than the commands spelled out,
     # because CI runs the same ones and a literal copied into two files drifts
