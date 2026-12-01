@@ -18,8 +18,7 @@
 #   CONTRIBUTING.md, named inside a shell command rather than a Dockerfile
 #   FROM line.
 # - the gitleaks image in .github/workflows/gitleaks.yml, a job container
-#   rather than a Dockerfile FROM line. Automated digest tracking is
-#   alrayyes/dotfiles#938.
+#   rather than a Dockerfile FROM line.
 version: 2
 
 updates:
