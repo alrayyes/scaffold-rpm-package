@@ -7,11 +7,8 @@ to this repo.
 
 ## What this is
 
-The GitHub-native sibling of `alrayyes/scaffold-rpm-package` on
-git.higherlearning.eu, built independently from the same spec rather than
-ported — the two are equivalent, not byte-identical. GitHub-native
-throughout: `.github/workflows/` (not `.forgejo/workflows/`),
-release-please (not semantic-release), Dependabot (not Renovate).
+A GitHub-native RPM package template: `.github/workflows/`, release-please
+and Dependabot.
 
 ## Commands
 
