@@ -19,6 +19,10 @@ This file is for whoever changes this template. The
 - **Docker** is also what the secret scan needs: the pre-commit and pre-push
   hooks and CI run [gitleaks](https://github.com/gitleaks/gitleaks) from the
   image `.github/gitleaks/Dockerfile` pins.
+- **An image pinned in more than one place** (the Fedora image here) has to
+  carry the same tag and digest in each. Dependabot bumps the copy it reads
+  and leaves the rest, so `scripts/check-image-pins.sh` fails the pre-push
+  hook and the `image-pins` CI job when two copies disagree.
 
 One command installs the linters and the git hooks:
 
