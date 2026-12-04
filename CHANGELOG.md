@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.7](https://github.com/alrayyes/scaffold-rpm-package/compare/v0.3.6...v0.3.7) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** keep tool image pins outside .github/ ([#65](https://github.com/alrayyes/scaffold-rpm-package/issues/65)) ([baba929](https://github.com/alrayyes/scaffold-rpm-package/commit/baba929e88b0e6c689d3265c7f7f1518e08faf3c))
+
 ## [0.3.6](https://github.com/alrayyes/scaffold-rpm-package/compare/v0.3.5...v0.3.6) (2026-11-30)
 
 
