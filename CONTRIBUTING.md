@@ -13,7 +13,7 @@ This file is for whoever changes this template. The
   would work the same way for everyone. `scripts/rpm-build-lint.sh` is
   what actually runs; both the pre-push hook and `ci.yml` call it.
 - **[bun](https://bun.sh)**, for the tooling that isn't RPM — commitlint,
-  Prettier, markdownlint, and the [lefthook](https://lefthook.dev) that
+  Biome, markdownlint, and the [lefthook](https://lefthook.dev) that
   runs the git hooks. There's a `package.json`, but nothing here is
   JavaScript; it exists only so those tools resolve and stay pinned.
 - **Docker** is also what the secret scan needs: the pre-commit and pre-push
@@ -40,7 +40,7 @@ Every one of these is what a hook or CI runs — see `lefthook.yml` and
 `.github/workflows/*.yml` for exactly which.
 
 ```sh
-bun run format:check       # prettier --check, add --write to fix
+bun run format:check       # biome format, add --write to fix
 bun run lint:md
 
 # Build and lint the RPM, same as the pre-push hook and ci.yml's build job.
