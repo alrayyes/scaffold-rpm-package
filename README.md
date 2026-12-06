@@ -23,7 +23,7 @@ this paragraph.
   [CONTRIBUTING.md](CONTRIBUTING.md) for why it's containerized rather
   than run against whatever RPM tooling (if any) is on your own machine.
 - **[bun](https://bun.sh)**, for the tooling that isn't RPM packaging —
-  commitlint, Prettier, markdownlint, and the
+  commitlint, Biome, markdownlint, and the
   [lefthook](https://lefthook.dev) that runs the git hooks.
 - The git hooks also run their secret scan under Docker, so there's no
   gitleaks to install.
