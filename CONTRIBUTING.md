@@ -76,8 +76,8 @@ doesn't catch on its own, fails here instead of shipping.
 ## Dependency overrides
 
 `overrides` in `package.json` forces patched versions of transitive packages
-that `bun audit` flagged. `katex` is the odd one: `micromark-extension-math`
-asks for `^0.16.0`, and the advisory is only fixed from 0.18.2, so no version
+that `bun audit` flags. `katex` is the odd one: `micromark-extension-math` asks
+for `^0.16.0`, and the advisory is only fixed from 0.18.2, so no version
 satisfies both. It works because markdownlint only uses the parser.
 
 Drop an override once every dependent's range allows a patched version. Run
