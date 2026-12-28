@@ -13,6 +13,7 @@
       "**/*.yaml",
       "!node_modules",
       "!.bun-cache",
+      "!!**/.rpm-home",
       "!bun.lock",
       "!*.rpm",
       "!*.src.rpm",
