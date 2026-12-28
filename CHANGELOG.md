@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.8](https://github.com/alrayyes/scaffold-rpm-package/compare/v0.3.7...v0.3.8) (2026-12-28)
+
+
+### Bug Fixes
+
+* **lint:** keep biome out of the rpm build home ([a93f102](https://github.com/alrayyes/scaffold-rpm-package/commit/a93f1020432297bd35429823b6e1ab50742745b1))
+
 ## [0.3.7](https://github.com/alrayyes/scaffold-rpm-package/compare/v0.3.6...v0.3.7) (2026-12-04)
 
 
