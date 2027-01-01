@@ -1,9 +1,7 @@
-# Auto-merge lands Dependabot's pull requests as GITHUB_TOKEN, and events that
-# token causes (push, pull_request closed, ...) trigger no workflows, so main
-# got no ci or release run for them. workflow_dispatch is the one exception.
-# Arming the merge with a PAT would avoid this, but it'd need a copy of the
-# token in the Dependabot secrets store. This needs no secret: it notices a
-# main head with no ci run and dispatches both.
+# A fallback. Events a GITHUB_TOKEN causes (push, pull_request closed, ...)
+# trigger no workflows, so a merge made with it leaves main with no ci or release
+# run. Dependabot's auto-merge uses RELEASE_TOKEN to avoid that; this notices any
+# main head with no ci run and dispatches both, with no secret of its own.
 name: main-checks
 
 on:
