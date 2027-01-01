@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.9](https://github.com/alrayyes/scaffold-rpm-package/compare/v0.3.8...v0.3.9) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** merge Dependabot pull requests with RELEASE_TOKEN ([#89](https://github.com/alrayyes/scaffold-rpm-package/issues/89)) ([f4f59a0](https://github.com/alrayyes/scaffold-rpm-package/commit/f4f59a0e3aa792482e4ded2e74bda36bcb5de167))
+
 ## [0.3.8](https://github.com/alrayyes/scaffold-rpm-package/compare/v0.3.7...v0.3.8) (2026-12-28)
 
 
